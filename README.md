@@ -1,4 +1,4 @@
-# IWT — Internet and Web Technologies Lab
+# IWT — Introduction to Web Technologies Lab
 
 A collection of 21 lab experiments covering web architecture, semantic HTML5, forms and validation, accessibility and SEO, CSS3 styling and layout systems, Bootstrap, and cross-browser debugging.
 
